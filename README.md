@@ -1,4 +1,4 @@
-# **RLHF in Notebooks 🧠**
+# **RLHF in Notebooks **
 
 Ce projet est né d'une question simple : comment ChatGPT apprend-il à être "utile" et non juste à prédire des tokens ?  
 La réponse courte, c'est le **RLHF — Reinforcement Learning from Human Feedback**. La réponse longue, c'est ce repo.
